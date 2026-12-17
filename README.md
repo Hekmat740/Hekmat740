@@ -1,35 +1,50 @@
-<h1 align="center">Hi there, I'm Hekmataullah Rozi 👋</h1>
-<h3 align="center">Cybersecurity Researcher | Bug Bounty Hunter | Web Developer</h3>
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
----
+<p align="center">
+  <img src="https://komarev.com" alt="Hekmat740" />
+  <a href="https://upwork.com">
+    <img src="https://shields.io" alt="Upwork" />
+  </a>
+</p>
+
+<img src="https://githubusercontent.com" width="100%">
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working as a **Freelance Developer & Security Researcher** on [Upwork](https://upwork.com)
-- 🛡️ Focused on **Web Application Security, Bug Bounty Hunting, and Penetration Testing**
-- 💻 Skilled in **Kali Linux, Networking, and IT Infrastructure**
-- 🌱 Always exploring new vulnerabilities, exploits, and modern web technologies
+- 🛡️ **Cybersecurity Researcher & Bug Bounty Hunter** specializing in Web Application Security & Vulnerability Assessment.
+- 💼 Working as a **Freelance Developer & Security Researcher** on [Upwork](https://upwork.com).
+- 🐧 Daily driving **Kali Linux** for penetration testing, network analysis, and security automation.
+- 🚀 Passionate about **Python, JavaScript**, and building secure, modern web solutions.
 
----
+<img src="https://githubusercontent.com" width="100%">
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Languages, Frameworks & Cyber Tools
 
-#### 💻 Languages & Web Development
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+<div align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <br>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</div>
 
-#### 🛡️ Cybersecurity, OS & Networking
-![Kali](https://shields.io)
-![Linux](https://shields.io)
-![Burp Suite](https://shields.io)
-![Wireshark](https://shields.io)
-![Networking](https://shields.io)
+<img src="https://githubusercontent.com" width="100%">
 
----
+### 📊 Live GitHub Analytics
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://vercel.app" alt="Hekmat740's GitHub stats" />
-  <img src="https://vercel.app" alt="Top Languages" />
-</p>
+<div align="center">
+  <img height="180em" src="https://vercel.app" />
+  <img height="180em" src="https://vercel.app" />
+</div>
+
+<div align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</div>
