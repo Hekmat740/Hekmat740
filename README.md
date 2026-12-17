@@ -20,9 +20,10 @@
 ![CSS3](https://shields.io)
 
 #### 🛡️ Cybersecurity, OS & Networking
-![Kali Linux](https://shields.io)
-![Burp Suite](https://shields.io)
+![Kali](https://shields.io)
 ![Linux](https://shields.io)
+![Burp Suite](https://shields.io)
+![Wireshark](https://shields.io)
 ![Networking](https://shields.io)
 
 ---
