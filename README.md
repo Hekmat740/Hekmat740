@@ -1,50 +1,18 @@
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+# 💫 About Me:
+• 🛡️ Cybersecurity Researcher & Bug Bounty Hunter specializing in Web Security<br>• 💼 Working as a Freelance Developer & Security Researcher on Upwork<br>• 🐧 Daily driving Kali Linux for penetration testing and network analysis<br>• 🚀 Building secure web applications with Python and JavaScript
 
-<p align="center">
-  <img src="https://komarev.com" alt="Hekmat740" />
-  <a href="https://upwork.com">
-    <img src="https://shields.io" alt="Upwork" />
-  </a>
-</p>
 
-<img src="https://githubusercontent.com" width="100%">
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hekmatallahrozi740@gmail.com) 
 
-### 👨‍💻 About Me
-- 🛡️ **Cybersecurity Researcher & Bug Bounty Hunter** specializing in Web Application Security & Vulnerability Assessment.
-- 💼 Working as a **Freelance Developer & Security Researcher** on [Upwork](https://upwork.com).
-- 🐧 Daily driving **Kali Linux** for penetration testing, network analysis, and security automation.
-- 🚀 Passionate about **Python, JavaScript**, and building secure, modern web solutions.
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Hekmat740&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Hekmat740&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Hekmat740&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<img src="https://githubusercontent.com" width="100%">
+---
+[![](https://komarev.com/ghpvc/?username=Hekmat740&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🛠️ Languages, Frameworks & Cyber Tools
-
-<div align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <br>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</div>
-
-<img src="https://githubusercontent.com" width="100%">
-
-### 📊 Live GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
